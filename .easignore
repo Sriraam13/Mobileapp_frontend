@@ -11,3 +11,5 @@ lint-output*.txt
 qr_codes_output/
 android/
 ios/
+*.apk
+*.aab
